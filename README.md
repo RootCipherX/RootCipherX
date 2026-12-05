@@ -167,6 +167,7 @@ My current focus is on **Network Security, SIEM Operations, Cloud Identity (IAM)
 
 | Repository | Focus & Methodology | Primary Tech |
 | :--- | :--- | :--- |
+| [**Windows Defender Firewall Administration**](https://github.com/RootCipherX/windows-defender-firewall-rules-administration) | Host-based firewall hardening on Windows Server 2022 covering inbound TCP 80, outbound Edge app blocking, and ICMPv4 ping filtering. | `Windows Server` `Firewall` `PowerShell` |
 | [**Snort IDS Traffic Analysis**](https://github.com/RootCipherX/cybersecurity-snort-ids-configuration) | Network tap configuration, signature writing, and real-time malicious packet detection. | `Snort IDS` `Packet Analysis` |
 | [**Wireshark Installation & Hardening**](https://github.com/RootCipherX/cybersecurity-wireshark-installation-guide) | Packet capture optimization and securing packet sniffers with non-root capability drops. | `Wireshark` `Linux Hardening` |
 | [**Burp Suite Environment Maintenance**](https://github.com/RootCipherX/cybersecurity-burpsuite-clean-installation-environment-reset) | Advanced package state resolution, dependency troubleshooting, and clean deployments. | `Burp Suite` `Debian` |
